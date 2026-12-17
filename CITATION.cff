@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you reference this work, please cite the published article."
+title: "District Heating Forecasting Portfolio"
+authors:
+  - family-names: Kim
+    given-names: Yunjae
+preferred-citation:
+  type: article
+  title: "Input-Variable Selection for Hourly Heat Demand Forecasting in a District-Heated Residential Complex: A Single-Complex Case Study"
+  authors:
+    - {family-names: Sim, given-names: Taeyong}
+    - {family-names: Kim, given-names: Yunjae}
+    - {family-names: Ryu, given-names: SangHyun}
+    - {family-names: Lee, given-names: Dongjun}
+    - {family-names: Lee, given-names: Sujin}
+    - {family-names: Chun, given-names: Chang-Jae}
+    - {family-names: Song, given-names: Hyoung-Kyu}
+    - {family-names: Moon, given-names: Hyeonjoon}
+  journal: Buildings
+  year: 2026
+  volume: 16
+  issue: 23
+  article-number: 4874
+  doi: 10.3390/buildings16234874
